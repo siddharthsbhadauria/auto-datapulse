@@ -1,12 +1,12 @@
 # 🖥️ UGREEN NAS Telemetry Report - 2026-12-03
 
-*Generated automatically by Auto-DataPulse at 2026-12-03T22:07:31Z*
+*Generated automatically by Auto-DataPulse at 2026-12-03T22:22:33Z*
 
 ---
 
 ## 📊 System Overview
-- **CPU Utilization**: `13.2%`
-- **RAM Usage**: `9.09 GB` / `31.12 GB` (`29.2%`)
+- **CPU Utilization**: `9.3%`
+- **RAM Usage**: `9.11 GB` / `31.12 GB` (`29.3%`)
 - **Disk Usage**: `341.52 GB` / `916.12 GB` (`37.5%`)
 - **System Health Status**: `HEALTHY`
 
